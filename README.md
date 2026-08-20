@@ -1,6 +1,6 @@
-# ADEnum
+# YADEnum
 
-ADEnum is a C#/.NET based Active Directory enumeration tool built for learning and authorized security testing.
+YADEnum is a C#/.NET based Active Directory enumeration tool built for learning and authorized security testing.
 
 It uses LDAP and .NET's `System.DirectoryServices` API to query and enumerate information from an Active Directory environment.
 
@@ -25,9 +25,9 @@ It uses LDAP and .NET's `System.DirectoryServices` API to query and enumerate in
 Clone the repository:
 
 ```bash
-git clone https://github.com/yamish67/ADEnum.git
+git clone https://github.com/yamish67/YADEnum.git
 
-cd ADEnum
+cd YADEnum
 
 dotnet build
 ```

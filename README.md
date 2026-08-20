@@ -38,6 +38,10 @@ dotnet build
 dotnet run
 ```
 
+## Download
+
+Download the latest Windows executable from Releases.
+
 ## Disclaimer
 
 - This tool is intended for educational purposes and authorized security testing only.

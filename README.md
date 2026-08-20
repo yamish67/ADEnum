@@ -40,7 +40,7 @@ dotnet run
 
 ## Download
 
-Download the latest Windows executable from Releases.
+Download the latest Windows executable from the [Releases](../../releases) page.
 
 ## Disclaimer
 
